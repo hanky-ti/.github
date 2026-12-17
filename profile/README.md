@@ -2,7 +2,7 @@
 
 <div align="center">
 
-<img src="https://raw.githubusercontent.com/hanky-ti/.github/main/profile/assets/hero.png" width="100%" alt="{hanky} · Soluções digitais que destravam o seu negócio. Sistemas sob medida, sites e automações para pequenas e médias empresas. Jundiaí/SP, atendimento remoto em todo o Brasil.">
+<a href="https://hanky.com.br"><img src="https://raw.githubusercontent.com/hanky-ti/.github/main/profile/assets/hero.png" width="100%" alt="{hanky} · Soluções digitais que destravam o seu negócio. Sistemas sob medida, sites e automações para pequenas e médias empresas. Jundiaí/SP, atendimento remoto em todo o Brasil."></a>
 
 <br>
 
@@ -44,7 +44,7 @@ Somos a **Hanky Soluções Digitais**, uma software house que cria tecnologia pr
 
 <div align="center">
 
-**[contato@hanky.com.br](mailto:contato@hanky.com.br)** &nbsp;·&nbsp; **[suporte@hanky.com.br](mailto:suporte@hanky.com.br)**
+**[hanky.com.br](https://hanky.com.br)** &nbsp;·&nbsp; **[contato@hanky.com.br](mailto:contato@hanky.com.br)** &nbsp;·&nbsp; **[suporte@hanky.com.br](mailto:suporte@hanky.com.br)**
 
 <sub>`{ inovação · proximidade · acessibilidade · confiabilidade · adaptabilidade }`</sub>
 
