@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="190" viewBox="0 0 880 190" role="img" aria-label="Terminal: hanky diagnostico — entendendo a rotina, mapeando gargalos, desenhando a solução, pronto para destravar">
+  <title>hanky diagnostico</title>
+  <style>
+    .t{font-family:ui-monospace,SFMono-Regular,'JetBrains Mono',Menlo,Consolas,monospace;font-size:14px;fill:#DDE2FF}
+    .p{fill:#2EC4B6}.m{fill:#8089B0}.ok{fill:#2EC4B6}.w{fill:#F7F7FF;font-weight:700}
+    .l{opacity:0;animation:show 10s infinite}
+    .l1{animation-delay:.2s}.l2{animation-delay:1.4s}.l3{animation-delay:2.4s}.l4{animation-delay:3.4s}.l5{animation-delay:4.6s}
+    @keyframes show{0%{opacity:0}2%{opacity:1}88%{opacity:1}92%{opacity:0}100%{opacity:0}}
+    .cur{animation:blink 1s steps(1) infinite}
+    @keyframes blink{50%{opacity:0}}
+    @media (prefers-reduced-motion: reduce){.l{animation:none;opacity:1}.cur{animation:none}}
+  </style>
+  <defs>
+    <linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#030830"/><stop offset="1" stop-color="#0A1A5C"/></linearGradient>
+  </defs>
+  <rect x="1" y="1" width="878" height="188" rx="16" fill="url(#g)" stroke="#25336A"/>
+  <circle cx="24" cy="22" r="5" fill="#F7F7FF" opacity=".18"/><circle cx="42" cy="22" r="5" fill="#F7F7FF" opacity=".18"/><circle cx="60" cy="22" r="5" fill="#F7F7FF" opacity=".18"/>
+  <text x="856" y="27" text-anchor="end" class="t m" style="font-size:12px">~/hanky</text>
+  <line x1="1" y1="42" x2="879" y2="42" stroke="#F7F7FF" stroke-opacity=".08"/>
+  <g class="l l1"><text x="24" y="72" class="t"><tspan class="p">$</tspan> hanky diagnostico --empresa <tspan class="ok">"sua-empresa"</tspan></text></g>
+  <g class="l l2"><text x="24" y="98" class="t"><tspan class="ok">✓</tspan> entendendo a rotina <tspan class="m">.............</tspan> ok</text></g>
+  <g class="l l3"><text x="24" y="122" class="t"><tspan class="ok">✓</tspan> mapeando gargalos <tspan class="m">...............</tspan> ok</text></g>
+  <g class="l l4"><text x="24" y="146" class="t"><tspan class="ok">✓</tspan> desenhando a solução sob medida <tspan class="m">.</tspan> ok</text></g>
+  <g class="l l5"><text x="24" y="172" class="t w"><tspan class="p">{</tspan> pronto para destravar o seu negócio <tspan class="p">}</tspan><tspan class="cur p"> ▍</tspan></text></g>
+</svg>
